@@ -2,7 +2,7 @@
 
 - Landing page displaying a list of projects
 - Form to add a new project (title + description)
-- Search bar that filters projects by title as you type
+- Search bar 
 - Delete button on each project card
 
 ## Built With
