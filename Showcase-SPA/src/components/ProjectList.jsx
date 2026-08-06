@@ -3,6 +3,7 @@ import ProjectItem from './ProjectItem.jsx'
 function ProjectList({ projects, onDeleteProject }) {
   return (
     <div>
+      {/*If statement for no projects*/}
       {projects.length === 0 ? (
         <p className="text-center italic text-gray-500">No projects found.</p>
       ) : (
